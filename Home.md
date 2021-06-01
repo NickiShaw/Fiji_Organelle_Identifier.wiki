@@ -1,5 +1,13 @@
 Welcome to the Fiji_Organelle_Identifier wiki! This page explains the automatic algorithm as well as the manual options for editing electron microscopy photos of skeletal muscle.
 
+# Initial Check
+
+Because the program requires an 8-bit greyscale image, the program checks this before anything else is done, if you do not have the correct image type the following window will appear:
+
+<img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/8-bit_window.jpg" alt="Initialization manual search window" width="600"/>
+
+If this happens you can easily convert your photo in Fiji by selecting `Image > Type > 8-bit`.
+
 ## The following steps are the general outline for the program:
 1. Resizing
   - If the input image is more than 1500 X 1500 pixels it is downsized bilinearly (keeping the original aspect ratio)
@@ -9,13 +17,16 @@ Welcome to the Fiji_Organelle_Identifier wiki! This page explains the automatic 
 4. [Manual edits]()
 5. [Save Results]()
 
-
-
-# Automatic processing:
+# 2. Automatic processing:
 1.  
 
 ![Organelle identifier algorithm](https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Algorithm.jpg)
 
 
-# Filtering:
+# 3. Filtering:
 1. Users are given the opportunity to tune the contours located automatically
+
+
+# 4. Manual Edits:
+
+# 5. Save Results:
