@@ -8,3 +8,14 @@ Welcome to the Fiji_Organelle_Identifier wiki! This page explains the automatic 
 3. :arrow_right_hook: [Filtering]()
 4. [Manual edits]()
 5. [Save Results]()
+
+
+
+# Automatic processing:
+1.  
+
+![Organelle identifier algorithm](https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Algorithm.jpg)
+
+
+# Filtering:
+1. Users are given the opportunity to tune the contours located automatically
