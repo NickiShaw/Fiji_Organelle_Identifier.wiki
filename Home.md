@@ -19,9 +19,12 @@ If this happens you can easily convert your photo in Fiji by selecting `Image > 
 
 # 2. Automatic processing:
 Below is a [general outline](https://github.com/NickiShaw/Fiji_Organelle_Identifier/wiki#automatic-processing-outline) of the processing steps involved. Initially, inputs of the maximum and minimum expected size of the particles are taken through the following popup window:
+
 <img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Expected_size_window.jpg" alt="Initialization manual search window" width="300"/>
+
 These give a general filtering cutoff that helps the algorithm narrow down particle candidates.
 If the `Set manual threshold` option is checked in this window, a second popup will appear, allowing the user to set a threshold value to be applied to all the regions of interest (ROIs). Otherwise the algorithm will use the average intensity of each ROI to set the threshold for conversion to a binary image. Greyscale images are comprised of pixels that have values from 0 to 255 (0 = black and 255 = white) thus any value set in the manual threshold window must be between 0 and 255.
+
 <img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Set_manual_threshold_window.jpg" alt="Initialization manual search window" width="400"/>
 
 
