@@ -18,9 +18,10 @@ If this happens you can easily convert your photo in Fiji by selecting `Image > 
 5. [Save Results]()
 
 # 2. Automatic processing:
-1.  
+Below is a general outline of the processing steps involved. Initially, inputs of the maximum and minimum expected size of the particles are taken through the following popup window:
 
-![Organelle identifier algorithm](https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Algorithm.jpg)
+
+#![Organelle identifier algorithm](https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Algorithm.jpg)
 
 
 # 3. Filtering:
