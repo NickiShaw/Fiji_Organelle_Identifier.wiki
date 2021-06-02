@@ -38,11 +38,11 @@ The general outline shows the image is first being split into ROIs larger than t
 # 3. Automatic particle filtering:
 Users are now given the opportunity to tune the contours located automatically. The following window appears, ratio and circularity are the more useful filtering options so they are automatically set to be applied. To set one of the other filtering parameters, unselect the checkbox below the parameter (and the un-apply a parameter, make sure the checkbox below is checked).
 
-<img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Filtering_window.jpg" alt="Initialization manual search window" width="300"/>
+<img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Filtering_window.jpg" alt="Initialization manual search window" width="400"/>
 
 Tuning these parameters is recommended, once applied your filtered image and the following window will appear. Press `OK` to keep the changes and `No - return to filtering` to try filtering again from the original output (i.e. reverse filtering changes).
 
-<img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Filtering_window.jpg" alt="Initialization manual search window" width="300"/>
+<img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/FIltering_keep_changes.jpg" alt="Initialization manual search window" width="300"/>
 
 
 
