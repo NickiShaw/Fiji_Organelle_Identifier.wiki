@@ -4,7 +4,7 @@ Welcome to the Fiji_Organelle_Identifier wiki! This page explains the automatic 
 
 Because the program requires an 8-bit greyscale image, the program checks this before anything else is done, if you do not have the correct image type the following window will appear:
 
-<img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/8-bit_window.jpg" alt="Initialization manual search window" width="600"/>
+<img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/8-bit_window.jpg" alt="Initialization manual search window" width="400"/>
 
 If this happens you can easily convert your photo in Fiji by selecting `Image > Type > 8-bit`.
 
