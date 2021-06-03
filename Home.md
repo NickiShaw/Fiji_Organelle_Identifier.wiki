@@ -50,8 +50,8 @@ The next window to appear will the following
 <img src="https://github.com/NickiShaw/Fiji_Organelle_Identifier/blob/main/Images/Manual_edits_window.jpg" alt="" width="400"/>
 
 There are four options in this menu:
-| Option        | Cool           |
-| ------------- | --------------:|
+| Option        | Tool           |
+| ------------- | -------------- |
 | Yes - Deletion/Detection/Drawing mode | Add contours by using the `rectangle tool` to draw ROIs around the particles, delete particles by selecting them with the `point tool`, and adding manually drawn particles with the `selection brush tool` |
 | Yes - Fine-tuning mode | Fine-tune the edges of existing contours using the `selection brush tool` |
 | Find lipid droplets | Automatically detects particles with high intensity values |
